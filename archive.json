@@ -3,6 +3,14 @@
   "description": "每日推送正文归档，供个人工作台读取（不含密钥）",
   "items": [
     {
+      "id": "2026-12-04-papers",
+      "date": "2026-12-04",
+      "task": "papers",
+      "category": "paper",
+      "title": "研究方向前沿论文 2026-12-04",
+      "content": "# 研究方向前沿论文 · 2026-12-04\n\n近 1 年内 IEEE 一区/二区顶刊真实论文 **2 篇**（正式发表 **2 篇** + 网络首发 **0 篇**），多方向混合；题目/期刊/DOI 来自 Crossref，非 AI 编造：\n\n## 1. Physics-Guided Dual-Stream Fusion Network for Fault Detection of Induction Motors Using Multi-Sensor Signals\n**期刊**：IEEE Trans. Energy Conversion ｜ **时间**：2026-12 ｜ 作者：Huang 等 ｜ 有源配电网故障检测与定位 · 正式发表\n**DOI**：https://doi.org/10.1109/tec.2026.3726800\n**导读**：提出物理引导双流融合网络，用多传感器信号做感应电机故障检测，可供新能源系统多源信号故障诊断借鉴。\n\n## 2. Real-Time Measurement of Transition Resistance and Full-Time Fault Feeder Selection for Random Arc-Fault in Active Distribution Networks\n**期刊**：IEEE Trans. Smart Grid ｜ **时间**：2026-11 ｜ 作者：Liu 等 ｜ 有源配电网故障检测与定位 · 正式发表\n**DOI**：https://doi.org/10.1109/tsg.2026.3700896\n**导读**：研究有源配电网随机电弧故障的过渡电阻实时测量与全天候选线，直接关联有源配电网故障定位方向。\n\n---\n> 说明：① SCI 一区/二区是期刊分区标签（JCR/中科院），免费学术 API 不提供该字段；本推送通过锁定 IEEE Transactions 系列顶刊（公认 Q1/Q2）来近似。②「网络首发」= 已在线发表、尚未编入卷期的 Early Access；「正式发表」= 已见刊，两者均在近 1 年内。③ 请点 DOI 到出版社页面核实全文。"
+    },
+    {
       "id": "2026-12-04-knowledge",
       "date": "2026-12-04",
       "task": "knowledge",
