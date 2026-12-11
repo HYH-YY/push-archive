@@ -3,6 +3,14 @@
   "description": "每日推送正文归档，供个人工作台读取（不含密钥）",
   "items": [
     {
+      "id": "2026-12-11-papers",
+      "date": "2026-12-11",
+      "task": "papers",
+      "category": "paper",
+      "title": "研究方向前沿论文 2026-12-11",
+      "content": "# 研究方向前沿论文 · 2026-12-11\n\n近 1 年内 IEEE 一区/二区顶刊真实论文 **2 篇**（正式发表 **2 篇** + 网络首发 **0 篇**），多方向混合；题目/期刊/DOI 来自 Crossref，非 AI 编造：\n\n## 1. Domain Generalization-Guided Power Converter Open-Circuit Fault Diagnosis: A Dynamic Decision Boundary Adaptation Strategy\n**期刊**：IEEE Trans. Power Electronics ｜ **时间**：2026-12 ｜ 作者：Liu 等 ｜ 电力系统故障诊断与机器学习 · 正式发表\n**DOI**：https://doi.org/10.1109/tpel.2026.3718942\n**导读**：面向功率变换器开路故障，用领域泛化与动态决策边界自适应提升跨工况诊断，契合新能源系统安全监测。\n\n## 2. Causality-Aware Spatiotemporal Adversarial Learning for Knowledge-Data Fault Diagnosis in Large-Scale Industrial Processes\n**期刊**：IEEE Trans. Neural Networks and Learning Systems ｜ **时间**：2026-12 ｜ 作者：Zhang 等 ｜ 电力系统故障诊断与机器学习 · 正式发表\n**DOI**：https://doi.org/10.1109/tnnls.2026.3710177\n**导读**：融合因果感知与时空对抗学习做知识-数据故障诊断，可借鉴于配电网故障定位与图神经网络建模。\n\n---\n> 说明：① SCI 一区/二区是期刊分区标签（JCR/中科院），免费学术 API 不提供该字段；本推送通过锁定 IEEE Transactions 系列顶刊（公认 Q1/Q2）来近似。②「网络首发」= 已在线发表、尚未编入卷期的 Early Access；「正式发表」= 已见刊，两者均在近 1 年内。③ 请点 DOI 到出版社页面核实全文。"
+    },
+    {
       "id": "2026-12-11-knowledge",
       "date": "2026-12-11",
       "task": "knowledge",
